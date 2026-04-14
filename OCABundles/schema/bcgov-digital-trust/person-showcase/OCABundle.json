@@ -172,6 +172,27 @@
         "primary_attribute": "given_names",
         "secondary_attribute": "family_name",
         "type": "aries/overlays/branding/1.0"
+      },
+      {
+        "capture_base": "EP4jXq7sdsWZUXFOdnmI2S9cKyw2SPKvuQdI_hL2lKGE",
+        "type": "aries/overlays/verifier-authorization/1.0",
+        "digest": "",
+        "name": "Trusted Verifier Challenge",
+        "version": "1.0",
+        "payload": {
+          "type": "anoncreds",
+          "data": [
+            {
+              "schema": "placeholder-trusted-verifier-schema",
+              "requestedAttributes": [
+                {
+                  "names": ["verifier_name"],
+                  "restrictions": [{ "cred_def_id": "placeholder-trusted-verifier-cred-def" }]
+                }
+              ]
+            }
+          ]
+        }
       }
     ]
   }
